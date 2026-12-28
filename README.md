@@ -27,15 +27,19 @@ I’m a developer from India who builds full-stack apps and agentic AI systems, 
 
 ---
 
+<div align="center">
+
 ## 🛠️ Tech Stack
 
 **Languages**<br/>
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 
 **Frontend**<br/>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -56,6 +60,9 @@ I’m a developer from India who builds full-stack apps and agentic AI systems, 
 ![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square)
 ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6B4FBB?style=flat-square)
 
+**Core CS**<br/>
+![Data Structures & Algorithms](https://img.shields.io/badge/Data_Structures_%26_Algorithms-6A5ACD?style=flat-square)
+
 **Tools & Platforms**<br/>
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -63,6 +70,19 @@ I’m a developer from India who builds full-stack apps and agentic AI systems, 
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square)
 ![Backstage](https://img.shields.io/badge/Backstage-9BF0E1?style=flat-square&logo=backstage&logoColor=black)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+</div>
+
+---
+
+<div align="center">
+
+## 🧩 Competitive Programming
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/lakshmiganesh0925/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/lakshmiganesh09)
+
+</div>
 
 ---
 
