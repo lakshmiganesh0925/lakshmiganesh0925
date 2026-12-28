@@ -125,14 +125,6 @@ A movie booking app that uses idempotency keys to prevent duplicate seat booking
 
 ---
 
-## 📚 Currently Learning
-
-- LangGraph
-- Model Context Protocol (MCP)
-- Multi-step autonomous agents
-
----
-
 ## 🤝 Let’s Connect
 
 I’m open to collaborating on **open-source**, **research** and **startup ideas**.
