@@ -6,7 +6,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:4c71f2&height=180&section=header&text=Lakshmi%20Ganesh%20Reddy%20Nandyala&fontSize=34&fontColor=ffffff&fontAlignY=38" width="100%" alt="Lakshmi Ganesh Reddy Nandyala" />
 
 <!-- Edit the typing lines here: separate with ; and use + for spaces -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=4C71F2&center=true&vCenter=true&width=600&lines=Software+Engineer;Building+Agentic+AI+Applications;Full-Stack+%7C+Angular+%C2%B7+Next.js+%C2%B7+Node.js;" alt="Typing banner" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=4C71F2&center=true&vCenter=true&width=600&lines=Software+Engineer;Building+Agentic+AI+Applications;Full-Stack+%7C+Angular+%C2%B7+Next.js+%C2%B7+Node.js;Platform+Engineering+%26+Developer+Experience" alt="Typing banner" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/lakshmi-ganesh-reddy-nandyala-1b0741229/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lakshmiganesh0925@gmail.com)
@@ -19,11 +19,18 @@
 ## 👨‍💻 About Me
 
 <!-- Update your bio here -->
-I’m a developer from India who builds full-stack apps and agentic AI systems, with a focus on developer experience . I like turning LLMs into tools that are useful and safe to run.
+I'm a Software Engineer from India with a B.Tech in Computer Science and Engineering (Data Science). I enjoy building scalable full-stack applications, backend systems, and AI-powered solutions that solve real-world problems.
 
-- 🎓 B.Tech in Computer Science Engineering (Data Science), 2024
-- 🎯 Growing as a software engineer in **agentic AI**
-- 💡 Interests: AI agents, developer platforms
+I have hands-on experience with Python, FastAPI, Angular, React, Next.js, Node.js, and SQL, along with practical exposure to Generative AI, RAG, and Agentic AI.
+
+During my internship at Euromonitor International, I worked with Angular, SQL Server, and AI-driven solutions, gaining experience in enterprise development and developer platforms.
+
+I'm passionate about exploring how LLMs and AI agents can be transformed into reliable, useful applications. I continuously learn new technologies and enjoy building projects that combine software engineering with AI.
+
+- 🔭 Currently exploring Agentic AI, RAG, and AI Agent Architectures
+- 🌱 Improving my skills in Backend Engineering and System Design
+- 💡 Interested in AI Applications, Developer Platforms, and Distributed Systems
+- 🤝 Open to collaborating on Open Source, AI, and Full-Stack Projects
 
 ---
 
@@ -122,6 +129,14 @@ A movie booking app that uses idempotency keys to prevent duplicate seat booking
 - 🎓 **B.Tech, CSE (Data Science)**, Sree Vidyanikethan Engineering College, 2024
 - 💼 **Software Intern**, Euromonitor International
 <!-- Add certifications and achievements here -->
+
+---
+
+## 📚 Currently Learning
+
+- LangGraph
+- Model Context Protocol (MCP)
+- Multi-step autonomous agents
 
 ---
 
